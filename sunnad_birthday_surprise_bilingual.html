@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Birthday Surprise for Sunnad Sir</title>
+<style>
+:root{--pink:#e879a7;--deep:#8f315f;--ink:#513246}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;color:var(--ink);font-family:Georgia,"Noto Sans Kannada",serif;background:radial-gradient(circle at top,#ffe8f1,#f4d9e8 48%,#e9def4);overflow-x:hidden}
+.float{position:fixed;pointer-events:none;opacity:.65;animation:float 7s ease-in-out infinite}
+.f1{top:8%;left:8%;font-size:26px}.f2{top:15%;right:9%;font-size:24px;animation-delay:1s}.f3{bottom:12%;left:10%;font-size:25px;animation-delay:2s}.f4{bottom:16%;right:8%;font-size:28px;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-17px) rotate(12deg)}}
+.card{width:min(100%,520px);padding:28px 23px 22px;border-radius:28px;background:#ffffffed;box-shadow:0 18px 55px #8f315f25;border:1px solid white;text-align:center}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b65b83}
+.icon{font-size:52px;margin:22px 0 10px}
+h1{font-size:clamp(25px,7vw,35px);line-height:1.35;color:var(--deep);margin:8px 0 14px}
+p{font-size:17px;line-height:1.8;margin:12px auto;max-width:430px}
+.muted{font:14px/1.6 Arial,sans-serif;color:#987286}
+button{border:0;border-radius:999px;padding:14px 22px;margin-top:20px;cursor:pointer;color:white;font-size:15px;font-weight:700;background:linear-gradient(135deg,#ec8ab1,#b94e83);box-shadow:0 8px 20px #c35e8c35}
+button:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.hidden{display:none}
+.dots{display:flex;justify-content:center;gap:7px;margin:22px 0 0}
+.dot{width:7px;height:7px;border-radius:9px;background:#f0c5d7}.dot.on{width:22px;background:#bd5685}
+.poem{background:#fff4f8;border-radius:18px;padding:13px 12px;margin-top:14px}
+.poem p{font-size:17px;line-height:1.95}
+.english{font-family:Arial,sans-serif;font-size:16px;line-height:1.75}
+.final{font-size:clamp(26px,7vw,36px);line-height:1.45;color:#b33e78;font-weight:bold}
+.sign{font-style:italic;color:#9c5a7a;margin-top:18px}
+.footer{font:12px Arial,sans-serif;color:#b18a9e;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="float f1">✦</div><div class="float f2">♡</div><div class="float f3">✧</div><div class="float f4">♡</div>
+<main class="card">
+<div class="eyebrow">A little surprise • made with warm wishes</div>
+
+<section id="s1">
+<div class="icon">💌</div>
+<h1>Dear Sunnad Sir…</h1>
+<p class="english">Someone has prepared a little surprise for you.<br>But the message is hidden behind a few clicks!</p>
+<p class="muted">No hurry… enjoy each little step. 😊</p>
+<button onclick="show(2)">Let's begin ✨</button>
+</section>
+
+<section id="s2" class="hidden">
+<div class="icon">🔎</div>
+<h1>First, a little thought…</h1>
+<p class="english">Have you ever noticed how a simple smile can make someone's ordinary day feel a little brighter?</p>
+<p class="english">Sometimes, without even knowing it, we become a happy thought in someone's day.</p>
+<button onclick="show(3)">That's a lovely thought… Next 💫</button>
+</section>
+
+<section id="s3" class="hidden">
+<div class="icon">🌷</div>
+<h1>A small appreciation</h1>
+<p class="english">A teacher may meet hundreds of students, but a few students will always remember the kindness, the lessons and the little moments.</p>
+<p class="english">Some people are remembered not because they try to be special, but simply because they are themselves.</p>
+<button onclick="show(4)">One more little message ❤️</button>
+</section>
+
+<section id="s4" class="hidden">
+<div class="icon">🎁</div>
+<h1>Before the surprise…</h1>
+<p class="english">This is not a big gift. Just a few words, a little effort, and a heartfelt wish for someone who deserves a beautiful day.</p>
+<p class="english">Ready to open your final message, Sunnad Sir?</p>
+<button onclick="show(5)">Open your surprise 🎉</button>
+</section>
+
+<section id="s5" class="hidden">
+<div class="icon">🎂💗🎂</div>
+<div class="final">Happy Birthday,<br>Sunnad Sir!</div>
+<p class="english">Wishing you a year filled with peace, good health, new opportunities and countless reasons to smile.</p>
+<div class="poem">
+<p>
+ಕೆಲವು ಹೆಸರುಗಳು ಮನಸ್ಸಿನಲ್ಲಿ<br>ಸುಂದರ ನೆನಪಾಗಿ ಉಳಿಯುತ್ತವೆ…<br><br>
+ಅಂತಹ ನೆನಪುಗಳಲ್ಲಿ ಒಂದು ಹೆಸರು — ಸುನಾದ್.<br><br>
+ನಿಮ್ಮ ನಗು ಹೂವಿನಂತೆ ಅರಳುತ್ತಿರಲಿ,<br>
+ನಿಮ್ಮ ಕನಸುಗಳು ಆಕಾಶದಷ್ಟು ಎತ್ತರಕ್ಕೇರಲಿ,<br>
+ಪ್ರತಿ ಹೆಜ್ಜೆಯಲ್ಲೂ ಯಶಸ್ಸು ಜೊತೆಯಾಗಿರಲಿ,<br>
+ನಿಮ್ಮ ಬದುಕು ಸಂತೋಷದಿಂದ ತುಂಬಿರಲಿ.<br><br>
+ಇಂದು ಮಾತ್ರವಲ್ಲ, ಪ್ರತಿದಿನವೂ<br>
+ನಿಮ್ಮ ಪಾಲಿಗೆ ವಿಶೇಷವಾಗಿರಲಿ!
+</p>
+</div>
+<p class="english sign">A little birthday wish, with respect and warm thoughts. ✨</p>
+<button onclick="show(1)">Read the surprise again ↻</button>
+</section>
+
+<div class="dots">
+<span class="dot on" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span><span class="dot" id="d4"></span><span class="dot" id="d5"></span>
+</div>
+<div class="footer">A small surprise, from the heart ♡</div>
+</main>
+<script>
+function show(n){
+ for(let i=1;i<=5;i++){
+  document.getElementById('s'+i).classList.toggle('hidden',i!==n);
+  document.getElementById('d'+i).classList.toggle('on',i===n);
+ }
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
